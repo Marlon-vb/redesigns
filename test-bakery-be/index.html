@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Test Bakery Brussels — Redesign Preview</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        * { font-family: 'Inter', system-ui, -apple-system, sans-serif; }
+        .gradient-hero {
+            background: linear-gradient(135deg, #0891b2 0%, #0e7490 100%);
+        }
+        .text-primary { color: #0891b2; }
+        .bg-primary { background-color: #0891b2; }
+        .bg-primary-dark { background-color: #0e7490; }
+        .hover-primary:hover { background-color: #0e7490; }
+        .border-primary { border-color: #0891b2; }
+        .btn-primary {
+            background-color: #0891b2;
+            transition: all 0.2s;
+        }
+        .btn-primary:hover {
+            background-color: #0e7490;
+            transform: translateY(-1px);
+        }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-900 antialiased">
+
+    <!-- Redesign Banner -->
+    <div class="bg-gray-900 text-white text-center py-3 text-sm">
+        This is a redesign preview for <strong>www.test-bakery.be</strong> — crafted by
+        <a href="https://montyinc.net" class="underline font-medium">Monty Inc.</a>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="bg-white/80 backdrop-blur-md sticky top-0 z-50 border-b border-gray-100">
+        <div class="max-w-6xl mx-auto px-6 py-4 flex items-center justify-between">
+            <a href="#" class="text-xl font-bold text-gray-900">Test Bakery Brussels</a>
+            <div class="hidden md:flex items-center gap-8">
+                <a href="#services" class="text-gray-600 hover:text-gray-900 transition-colors">Services</a>
+                <a href="#contact" class="text-gray-600 hover:text-gray-900 transition-colors">Contact</a>
+                <a href="#contact" class="btn-primary text-white px-5 py-2.5 rounded-lg text-sm font-medium">Get in Touch</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="gradient-hero text-white">
+        <div class="max-w-6xl mx-auto px-6 py-24 md:py-32">
+            <div class="max-w-2xl">
+                <h1 class="text-4xl md:text-5xl lg:text-6xl font-bold leading-tight mb-6">
+                    Test Bakery Brussels
+                </h1>
+                <p class="text-lg md:text-xl text-white/90 mb-8 leading-relaxed">
+                    Fresh artisan breads and pastries since 1995
+                </p>
+                <div class="flex flex-wrap gap-4">
+                    <a href="#contact" class="bg-white text-gray-900 px-8 py-3.5 rounded-lg font-semibold hover:bg-gray-100 transition-colors">
+                        Contact Us
+                    </a>
+                    <a href="#services" class="border-2 border-white/30 text-white px-8 py-3.5 rounded-lg font-semibold hover:bg-white/10 transition-colors">Our Services</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    
+    <section class="py-20 md:py-28 bg-white">
+        <div class="max-w-3xl mx-auto px-6 text-center">
+            <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-6">About Us</h2>
+            <p class="text-gray-600 text-lg leading-relaxed">A family-run bakery in the heart of Brussels.</p>
+        </div>
+    </section>
+
+    
+    <section id="services" class="py-20 md:py-28 bg-gray-50">
+        <div class="max-w-6xl mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4">Our Services</h2>
+                <p class="text-gray-600 text-lg">What we can do for you</p>
+            </div>
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <div class="bg-white rounded-2xl p-8 shadow-sm hover:shadow-md transition-shadow"><div class="text-3xl mb-4" style="color: #0891b2;">&#9733;</div><h3 class="text-lg font-semibold text-gray-900 mb-2">Artisan Bread</h3></div>
+<div class="bg-white rounded-2xl p-8 shadow-sm hover:shadow-md transition-shadow"><div class="text-3xl mb-4" style="color: #0891b2;">&#9830;</div><h3 class="text-lg font-semibold text-gray-900 mb-2">Croissants</h3></div>
+<div class="bg-white rounded-2xl p-8 shadow-sm hover:shadow-md transition-shadow"><div class="text-3xl mb-4" style="color: #0891b2;">&#9679;</div><h3 class="text-lg font-semibold text-gray-900 mb-2">Wedding Cakes</h3></div>
+<div class="bg-white rounded-2xl p-8 shadow-sm hover:shadow-md transition-shadow"><div class="text-3xl mb-4" style="color: #0891b2;">&#10003;</div><h3 class="text-lg font-semibold text-gray-900 mb-2">Catering</h3></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-20 md:py-28 bg-white">
+        <div class="max-w-6xl mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4">Get in Touch</h2>
+                <p class="text-gray-600 text-lg max-w-2xl mx-auto">
+                    Ready to work together? We'd love to hear from you.
+                </p>
+            </div>
+            <div class="max-w-2xl mx-auto">
+                <div class="bg-gray-50 rounded-2xl p-8 md:p-10 space-y-6">
+                    <div class="flex items-start gap-4"><div class="text-2xl">&#9993;</div><div><p class="font-medium text-gray-900">Email</p><a href="mailto:info@test-bakery.be" class="text-primary hover:underline">info@test-bakery.be</a></div></div>
+                    <div class="flex items-start gap-4"><div class="text-2xl">&#9742;</div><div><p class="font-medium text-gray-900">Phone</p><a href="tel:+32 2 555 12 34" class="text-primary hover:underline">+32 2 555 12 34</a></div></div>
+                    <div class="flex items-start gap-4"><div class="text-2xl">&#9873;</div><div><p class="font-medium text-gray-900">Address</p><p class="text-gray-600">Rue du Pain 42, 1000 Brussels</p></div></div>
+                    <div class="flex items-start gap-4"><div class="text-2xl">&#127760;</div><div><p class="font-medium text-gray-900">Current Website</p><a href="https://www.test-bakery.be" target="_blank" class="text-primary hover:underline">www.test-bakery.be</a></div></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-gray-400 py-12">
+        <div class="max-w-6xl mx-auto px-6 text-center">
+            <p class="text-white font-semibold text-lg mb-2">Test Bakery Brussels</p>
+            <p class="text-sm">Redesign preview by <a href="https://montyinc.net" class="text-white hover:underline">Monty Inc.</a></p>
+        </div>
+    </footer>
+
+</body>
+</html>
